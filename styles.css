@@ -2,3 +2,30 @@
 /* Brand identity logo asset */
 .brand-logo{display:block;width:46px;height:46px;object-fit:contain;flex:0 0 auto}
 @media(max-width:720px){.brand-logo{width:40px;height:40px}}
+
+
+/* Owner-provided photography: one shared image for all product cards and the hero. */
+.product-visual{
+  background-image:url("/images/products/abaya-default.jpg");
+  background-position:center 32%;
+  background-size:cover;
+}
+.product-visual:before{
+  background:linear-gradient(180deg,rgba(10,10,10,.08),rgba(10,10,10,.42));
+}
+.garment-shape{display:none}
+.hero{
+  background-image:
+    linear-gradient(90deg,rgba(5,5,5,.93) 0%,rgba(5,5,5,.78) 44%,rgba(5,5,5,.30) 100%),
+    url("/images/products/abaya-default.jpg");
+  background-size:cover;
+  background-position:center 32%;
+}
+@media(max-width:720px){
+  .hero{
+    background-image:
+      linear-gradient(90deg,rgba(5,5,5,.92),rgba(5,5,5,.58)),
+      url("/images/products/abaya-default.jpg");
+    background-position:center 30%;
+  }
+}
