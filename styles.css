@@ -38,9 +38,9 @@
 /* Desktop hero: preserve the exact existing image while showing the full frame. */
 @media (min-width:721px){
   .hero{
-    background-size: auto 100%;
-    background-position: right center;
-    background-repeat: no-repeat;
+    background-size: 100% 100%, auto 100%;
+    background-position: center, right center;
+    background-repeat: no-repeat, no-repeat;
     background-color:#080808;
   }
 }
