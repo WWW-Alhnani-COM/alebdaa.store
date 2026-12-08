@@ -134,3 +134,18 @@
   .reveal,.reveal.is-visible{opacity:1;transform:none;transition:none}
   .collection-card,.product-card,.button,.header-action,.product-order,.text-link,.whatsapp-float,.about-art-inner,.about-art-inner img{transition:none}
 }
+
+
+/* Responsive hero: fill the entire hero area while keeping the original image uncropped. */
+.hero{
+  background-size:100% 100%,100% 100% !important;
+  background-position:center center,center center !important;
+  background-repeat:no-repeat,no-repeat !important;
+  background-color:#080808;
+}
+@media(max-width:720px){
+  .hero{
+    background-size:100% 100%,100% 100% !important;
+    background-position:center center,center center !important;
+  }
+}
