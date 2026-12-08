@@ -33,3 +33,31 @@
 
 /* Use the official brand logo in the about-section emblem. */
 .about-art-inner img{display:block;width:132px;height:132px;object-fit:contain;max-width:82%;max-height:82%;}
+
+
+/* Desktop hero: preserve the exact existing image while showing the full frame. */
+@media (min-width:721px){
+  .hero{
+    background-size: auto 100%;
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-color:#080808;
+  }
+}
+
+/* Real abaya photography for the three collection tiles (Pexels free photos). */
+.collection-one:before{
+  background-image:url("https://images.pexels.com/photos/13838837/pexels-photo-13838837.jpeg?auto=compress&cs=tinysrgb&w=1200");
+  background-size:cover;
+  background-position:center 28%;
+}
+.collection-two:before{
+  background-image:url("https://images.pexels.com/photos/13791333/pexels-photo-13791333.jpeg?auto=compress&cs=tinysrgb&w=1200");
+  background-size:cover;
+  background-position:center 28%;
+}
+.collection-three:before{
+  background-image:url("https://images.pexels.com/photos/13791266/pexels-photo-13791266.jpeg?auto=compress&cs=tinysrgb&w=1200");
+  background-size:cover;
+  background-position:center 28%;
+}
