@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alebdaa-store.onrender.com/sitemap.xml
