@@ -29,3 +29,7 @@
     background-position:center 30%;
   }
 }
+
+
+/* Use the official brand logo in the about-section emblem. */
+.about-art-inner img{display:block;width:132px;height:132px;object-fit:contain;max-width:82%;max-height:82%;}
