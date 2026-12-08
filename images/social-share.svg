@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">مشغل الإبداع للعبايات الراقية</title><desc id="desc">عالم العبايات — أناقة تليق بك</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171510"/><stop offset="1" stop-color="#050505"/></linearGradient><radialGradient id="glow"><stop stop-color="#8d7028" stop-opacity=".34"/><stop offset="1" stop-color="#8d7028" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/><ellipse cx="930" cy="315" rx="390" ry="350" fill="url(#glow)"/>
+<rect x="42" y="42" width="1116" height="546" rx="8" fill="none" stroke="#d4af37" stroke-opacity=".55" stroke-width="2"/>
+<path d="M960 90 1110 240 960 390 810 240Z" fill="none" stroke="#d4af37" stroke-opacity=".22" stroke-width="2"/>
+<g transform="translate(880 150)"><rect width="160" height="160" rx="22" fill="#0a0a0a" stroke="#d4af37" stroke-width="3"/><path d="M80 14 146 80 80 146 14 80Z" fill="none" stroke="#d4af37" opacity=".6"/><text x="80" y="110" text-anchor="middle" font-family="serif" font-size="92" fill="#e6c767">إ</text></g>
+<text x="790" y="390" text-anchor="middle" direction="rtl" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#f5f1e7">مشغل الإبداع</text>
+<text x="790" y="452" text-anchor="middle" direction="rtl" font-family="Arial,sans-serif" font-size="31" fill="#d4af37">للعبايات الراقية</text>
+<path d="M610 490H970" stroke="#d4af37" stroke-opacity=".6"/>
+<text x="790" y="535" text-anchor="middle" direction="rtl" font-family="Arial,sans-serif" font-size="23" fill="#c9c1ae">عالم العبايات · صنعاء · جملة وتجزئة</text>
+<text x="125" y="545" font-family="Georgia,serif" font-size="17" letter-spacing="5" fill="#d4af37" opacity=".75">AL EBDAA · ELEGANT ABAYAS</text>
+</svg>
