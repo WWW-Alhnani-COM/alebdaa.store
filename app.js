@@ -38,3 +38,23 @@ document.querySelectorAll('a[href="#shipping"]').forEach(link => {
     document.querySelector(".shipping-strip")?.scrollIntoView({behavior:"smooth"});
   });
 });
+
+/* Accessible reveal-on-scroll motion for key storefront sections and cards. */
+const revealTargets = document.querySelectorAll(
+  ".section-heading, .collection-card, .product-card, .wholesale-content, .wholesale-stamp, .about-art, .about-copy, .size-intro, .size-table-wrap, .shipping-strip > div, .footer-brand, .footer-column"
+);
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -36px 0px" });
+
+  revealTargets.forEach((element, index) => {
+    element.classList.add("reveal");
+    element.style.transitionDelay = `${(index % 4) * 65}ms`;
+    revealObserver.observe(element);
+  });
+}
